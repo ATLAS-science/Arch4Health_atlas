@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,programme
+1,2025,talk,Pathfinding Future BCI System with Full-Stack Design Space Exploration,Hunjun Lee,,arch4health2025.txt
+1,2025,talk,Energy-Efficient Neural Networks for Medical Wearables,Lizy K. John,,arch4health2025.txt
+1,2025,talk,Addressing the Data Movement Overhead of Genomic Accelerators,Sang Woo Jun,,arch4health2025.txt
+1,2025,talk,Algorithms & Architectures for Long Read Sequence Analysis,Hasindu Gamaarachchi,,arch4health2025.txt
+1,2025,talk,Towards an Edge Algorithm-Hardware Co-Design Framework for Adaptive Sampling,Elton Shih,,arch4health2025.txt
+1,2025,talk,From Genomics to Proteomics: Architectural Solutions for Memory-Intensive Health Applications,Seunghee Han,,arch4health2025.txt
+1,2025,talk,Storage-Centric Systems for Genomics and Metagenomics,Nika Mansouri-Ghiasi,,arch4health2025.txt
+1,2025,talk,MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem,Konstantina Koliogeorgi,,arch4health2025.txt
+1,2025,talk,A Tightly-Coupled Hardware Accelerator for Fast Pattern Exact-Matching in Genome Analysis,Noelia Oliete Escuin,,arch4health2025.txt
+1,2025,talk,Current State and Future Directions in Scalable Agent-Based Simulation with TeraAgent,Lukas Breitwieser,,arch4health2025.txt
+2,2026,talk,Accelerating Genome Analysis,Onur Mutlu,,arch4health2026.txt
+2,2026,talk,Tackling Bioinformatics Challenges with Computer Architecture and HPC,Kisaru Liyanage,,arch4health2026.txt
+2,2026,talk,Lost in Translation: Harnessing the Power of Nanopore Electrical Signals in Genomics,Can Firtina,,arch4health2026.txt
+2,2026,talk,"Efficient, Accurate, Petabyte-Scale Indexing and Query of Biological Sequences",Harun Mustafa,,arch4health2026.txt
+2,2026,talk,From algorithms to AI in biology,Mile Sikic,,arch4health2026.txt
+2,2026,talk,"Storage-Centric System Design for Fast, Efficient, and Low-Cost Genomics and Metagenomics Analyses",Nika Mansouri-Ghiasi,,arch4health2026.txt
+2,2026,talk,When Biology Outpaces Compute: Compiler and Architecture Co-Design for Computational Biology,Syrine Ben Driss,,arch4health2026.txt
+2,2026,talk,MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem,Konstantina Koliogeorgi,,arch4health2026.txt
+2,2026,talk,"Enabling Genome Analysis at Extreme Scale: Algorithms, Software, and Hardware Accelerators",Yatish Turakhia,,arch4health2026.txt
+2,2026,talk,GenPairX: A Hardware-Algorithm Co-Designed Accelerator for Paired-End Read Mapping,Julien Eudine,,arch4health2026.txt
+3,2026,paper,"Scalable, Portable and Live Nanopore Sequence Analysis",Hasindu Gamaarachchi,,arch4health2026b.txt
+3,2026,paper,Chronic Disease Management Networks,Krishna Kant; Hirsa Kia,,arch4health2026b.txt
+3,2026,paper,Addressing Key Challenges in Accelerated Computing for Omics Pipelines,Bertil Schmidt,,arch4health2026b.txt
+3,2026,paper,POACHA: Partial Order Alignment Computation Hardware Acceleration,Zeynep Akcil; Berkan Sahin; Toygar Tanriverdi; Zülal Bingöl; Can Alkan,,arch4health2026b.txt
+3,2026,paper,In-depth data movement characterization of DNA read mapping algorithms,Berkan Sahin; Ecem Ilgün; Klea Zambaku; Can Alkan,,arch4health2026b.txt
+3,2026,paper,"Enabling Fast, Efficient, and Low-Cost Genomic and Metagenomic Analyses via Storage-Centric System Designs",Nika Mansouri-Ghiasi; Onur Mutlu,,arch4health2026b.txt
+3,2026,paper,Architecture for Health Initiative (Arch4Health): Computational Challenges in Health-Related Applications and the Role of Computer Architecture in Addressing Them,Nika Mansouri-Ghiasi; Konstantina Koliogeorgi; Onur Mutlu,,arch4health2026b.txt
+3,2026,talk,From Algorithm to Silicon: Hardware-Software Co-Design of a RISC-V Edit Distance Accelerator for Sequence Alignment,Max Doblas,,arch4health2026b.txt
+3,2026,talk,Accelerating Genome Analysis,Onur Mutlu,,arch4health2026b.txt
+3,2026,talk,A High-Performance and Low-Cost Algorithm-Architecture Co-Design for Graph-based Genome Analysis,Eirini Tzermpou,,arch4health2026b.txt
+3,2026,talk,Sequence Alignment Acceleration on the Edge Using an FPGA MPSoC,Eric Santigosa-Lepe,,arch4health2026b.txt
+3,2026,talk,Genomics: Scale-up and Scale-out with System in a Package as-a-Platform,Raghu Shankar,,arch4health2026b.txt
+3,2026,talk,MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem,Konstantina Koliogeorgi,,arch4health2026b.txt

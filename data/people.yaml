@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:berkan-sahin-dblpebaxhhhg, dblp: "410/7776"}
+  - {id: name:bertil-schmidt-dblpiaxbhdh, dblp: "80/1737"}
+  - {id: name:can-alkan-dblpaxcanalkan, dblp: "a/CanAlkan"}
+  - {id: name:can-firtina-dblpbidxihjf, dblp: "183/8795"}
+  - {id: name:ecem-ilgun-dblpeebxihhb, dblp: "441/8771"}
+  - {id: name:eirini-tzermpou-dblpefaxbdcd, dblp: "450/1323"}
+  - {id: name:harun-mustafa-dblpcdfxgfde, dblp: "235/6534"}
+  - {id: name:hasindu-gamaarachchi-dblpbffxjiii, dblp: "155/9888"}
+  - {id: name:hirsa-kia-dblpdidxfejh, dblp: "383/5497"}
+  - {id: name:hunjun-lee-dblpcfaxiiib, dblp: "250/8881"}
+  - {id: name:julien-eudine-dblpddexabja, dblp: "334/0190"}
+  - {id: name:kisaru-liyanage-dblpcfixacge, dblp: "258/0264"}
+  - {id: name:klea-zambaku-dblpebaxbbac, dblp: "410/1102"}
+  - {id: name:konstantina-koliogeorgi-dblpcacxcjce, dblp: "202/2924"}
+  - {id: name:krishna-kant-dblpcfxcfheyb, dblp: "25/2574-1"}
+  - {id: name:lizy-k-john-dblpjxlizykurianjohn, dblp: "j/LizyKurianJohn"}
+  - {id: name:lukas-breitwieser-dblpbidxgcbi, dblp: "183/6218"}
+  - {id: name:max-doblas-dblpciaxceba, dblp: "280/2410"}
+  - {id: name:mile-sikic-dblpgaxbadfh, dblp: "60/10357"}
+  - {id: name:nika-mansouri-ghiasi-dblpcafxbgcd, dblp: "205/1623"}
+  - {id: name:noelia-oliete-escuin-dblpdfjxcfbi, dblp: "359/2518"}
+  - {id: name:onur-mutlu-dblpmxonurmutlu, dblp: "m/OnurMutlu"}
+  - {id: name:raghu-shankar-dblpbgaxhefi, dblp: "160/7458"}
+  - {id: name:sang-woo-jun-dblpbcexhcab, dblp: "124/7201"}
+  - {id: name:seunghee-han-dblpfcxbbfch, dblp: "52/11527"}
+  - {id: name:toygar-tanriverdi-dblpeebxihdg, dblp: "441/8736"}
+  - {id: name:yatish-turakhia-dblpbcjxhfhh, dblp: "129/7577"}
+  - {id: name:zeynep-akcil-dblpeebxiebe, dblp: "441/8414"}
+  - {id: name:zulal-bingol-dblpchbxibbd, dblp: "271/8113"}

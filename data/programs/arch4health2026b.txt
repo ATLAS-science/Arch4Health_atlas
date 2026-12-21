@@ -1,0 +1,17 @@
+# Arch4Health 2026 (3rd Arch4Health), held with ICS 2026
+# source: dblp (conf/ics); https://events.safari.ethz.ch/ics26-arch4health/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Scalable, Portable and Live Nanopore Sequence Analysis | Hasindu Gamaarachchi {Hasindu Gamaarachchi Dblpbffxjiii}
+Chronic Disease Management Networks | Krishna Kant {Krishna Kant Dblpcfxcfheyb}; Hirsa Kia {Hirsa Kia Dblpdidxfejh}
+Addressing Key Challenges in Accelerated Computing for Omics Pipelines | Bertil Schmidt {Bertil Schmidt Dblpiaxbhdh}
+POACHA: Partial Order Alignment Computation Hardware Acceleration | Zeynep Akcil {Zeynep Akcil Dblpeebxiebe}; Berkan Sahin {Berkan Sahin Dblpebaxhhhg}; Toygar Tanriverdi {Toygar Tanriverdi Dblpeebxihdg}; Zülal Bingöl {Zülal Bingöl Dblpchbxibbd}; Can Alkan {Can Alkan Dblpaxcanalkan}
+In-depth data movement characterization of DNA read mapping algorithms | Berkan Sahin {Berkan Sahin Dblpebaxhhhg}; Ecem Ilgün {Ecem Ilgün Dblpeebxihhb}; Klea Zambaku {Klea Zambaku Dblpebaxbbac}; Can Alkan {Can Alkan Dblpaxcanalkan}
+Enabling Fast, Efficient, and Low-Cost Genomic and Metagenomic Analyses via Storage-Centric System Designs | Nika Mansouri-Ghiasi {Nika Mansouri-Ghiasi Dblpcafxbgcd}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+Architecture for Health Initiative (Arch4Health): Computational Challenges in Health-Related Applications and the Role of Computer Architecture in Addressing Them | Nika Mansouri-Ghiasi {Nika Mansouri-Ghiasi Dblpcafxbgcd}; Konstantina Koliogeorgi {Konstantina Koliogeorgi Dblpcacxcjce}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk From Algorithm to Silicon: Hardware-Software Co-Design of a RISC-V Edit Distance Accelerator for Sequence Alignment | Max Doblas {Max Doblas Dblpciaxceba}
+@talk Accelerating Genome Analysis | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk A High-Performance and Low-Cost Algorithm-Architecture Co-Design for Graph-based Genome Analysis | Eirini Tzermpou {Eirini Tzermpou Dblpefaxbdcd}
+@talk Sequence Alignment Acceleration on the Edge Using an FPGA MPSoC | Eric Santigosa-Lepe
+@talk Genomics: Scale-up and Scale-out with System in a Package as-a-Platform | Raghu Shankar {Raghu Shankar Dblpbgaxhefi}
+@talk MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem | Konstantina Koliogeorgi {Konstantina Koliogeorgi Dblpcacxcjce}
