@@ -1,0 +1,14 @@
+# Arch4Health 2025 (1st Arch4Health), held with MICRO 2025
+# source: https://nikamgh.github.io/arch4health/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@talk Pathfinding Future BCI System with Full-Stack Design Space Exploration | Hunjun Lee {Hunjun Lee Dblpcfaxiiib}
+@talk Energy-Efficient Neural Networks for Medical Wearables | Lizy K. John {Lizy K. John Dblpjxlizykurianjohn}
+@talk Addressing the Data Movement Overhead of Genomic Accelerators | Sang Woo Jun {Sang Woo Jun Dblpbcexhcab}
+@talk Algorithms & Architectures for Long Read Sequence Analysis | Hasindu Gamaarachchi {Hasindu Gamaarachchi Dblpbffxjiii}
+@talk Towards an Edge Algorithm-Hardware Co-Design Framework for Adaptive Sampling | Elton Shih
+@talk From Genomics to Proteomics: Architectural Solutions for Memory-Intensive Health Applications | Seunghee Han {Seunghee Han Dblpfcxbbfch}
+@talk Storage-Centric Systems for Genomics and Metagenomics | Nika Mansouri-Ghiasi {Nika Mansouri-Ghiasi Dblpcafxbgcd}
+@talk MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem | Konstantina Koliogeorgi {Konstantina Koliogeorgi Dblpcacxcjce}
+@talk A Tightly-Coupled Hardware Accelerator for Fast Pattern Exact-Matching in Genome Analysis | Noelia Oliete Escuin {Noelia Oliete Escuin Dblpdfjxcfbi}
+@talk Current State and Future Directions in Scalable Agent-Based Simulation with TeraAgent | Lukas Breitwieser {Lukas Breitwieser Dblpbidxgcbi}

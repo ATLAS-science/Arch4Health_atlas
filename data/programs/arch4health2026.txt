@@ -1,0 +1,14 @@
+# Arch4Health 2026 (2nd Arch4Health), held with HPCA 2026
+# source: https://events.safari.ethz.ch/hpca26-arch4health/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@talk Accelerating Genome Analysis | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk Tackling Bioinformatics Challenges with Computer Architecture and HPC | Kisaru Liyanage {Kisaru Liyanage Dblpcfixacge}
+@talk Lost in Translation: Harnessing the Power of Nanopore Electrical Signals in Genomics | Can Firtina {Can Firtina Dblpbidxihjf}
+@talk Efficient, Accurate, Petabyte-Scale Indexing and Query of Biological Sequences | Harun Mustafa {Harun Mustafa Dblpcdfxgfde}
+@talk From algorithms to AI in biology | Mile Sikic {Mile Sikic Dblpgaxbadfh}
+@talk Storage-Centric System Design for Fast, Efficient, and Low-Cost Genomics and Metagenomics Analyses | Nika Mansouri-Ghiasi {Nika Mansouri-Ghiasi Dblpcafxbgcd}
+@talk When Biology Outpaces Compute: Compiler and Architecture Co-Design for Computational Biology | Syrine Ben Driss
+@talk MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem | Konstantina Koliogeorgi {Konstantina Koliogeorgi Dblpcacxcjce}
+@talk Enabling Genome Analysis at Extreme Scale: Algorithms, Software, and Hardware Accelerators | Yatish Turakhia {Yatish Turakhia Dblpbcjxhfhh}
+@talk GenPairX: A Hardware-Algorithm Co-Designed Accelerator for Paired-End Read Mapping | Julien Eudine {Julien Eudine Dblpddexabja}

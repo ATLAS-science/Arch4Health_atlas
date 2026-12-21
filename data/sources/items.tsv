@@ -1,0 +1,35 @@
+# One row per programme item of Arch4Health. Read by tools/import_items.py. edition: the year; the second edition of the same year is 2025b, the third 2025c.
+edition	kind	title	people	source
+2025	talk	Pathfinding Future BCI System with Full-Stack Design Space Exploration	Hunjun Lee#250/8881	https://nikamgh.github.io/arch4health/
+2025	talk	Energy-Efficient Neural Networks for Medical Wearables	Lizy K. John#j/LizyKurianJohn	https://nikamgh.github.io/arch4health/
+2025	talk	Addressing the Data Movement Overhead of Genomic Accelerators	Sang Woo Jun#124/7201	https://nikamgh.github.io/arch4health/
+2025	talk	Algorithms & Architectures for Long Read Sequence Analysis	Hasindu Gamaarachchi#155/9888	https://nikamgh.github.io/arch4health/
+2025	talk	Towards an Edge Algorithm-Hardware Co-Design Framework for Adaptive Sampling	Elton Shih#	https://nikamgh.github.io/arch4health/
+2025	talk	From Genomics to Proteomics: Architectural Solutions for Memory-Intensive Health Applications	Seunghee Han#52/11527	https://nikamgh.github.io/arch4health/
+2025	talk	Storage-Centric Systems for Genomics and Metagenomics	Nika Mansouri-Ghiasi#205/1623	https://nikamgh.github.io/arch4health/
+2025	talk	MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem	Konstantina Koliogeorgi#202/2924	https://nikamgh.github.io/arch4health/
+2025	talk	A Tightly-Coupled Hardware Accelerator for Fast Pattern Exact-Matching in Genome Analysis	Noelia Oliete Escuin#359/2518	https://nikamgh.github.io/arch4health/
+2025	talk	Current State and Future Directions in Scalable Agent-Based Simulation with TeraAgent	Lukas Breitwieser#183/6218	https://nikamgh.github.io/arch4health/
+2026	talk	Accelerating Genome Analysis	Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/hpca26-arch4health/
+2026	talk	Tackling Bioinformatics Challenges with Computer Architecture and HPC	Kisaru Liyanage#258/0264	https://events.safari.ethz.ch/hpca26-arch4health/
+2026	talk	Lost in Translation: Harnessing the Power of Nanopore Electrical Signals in Genomics	Can Firtina#183/8795	https://events.safari.ethz.ch/hpca26-arch4health/
+2026	talk	Efficient, Accurate, Petabyte-Scale Indexing and Query of Biological Sequences	Harun Mustafa#235/6534	https://events.safari.ethz.ch/hpca26-arch4health/
+2026	talk	From algorithms to AI in biology	Mile Sikic#60/10357	https://events.safari.ethz.ch/hpca26-arch4health/
+2026	talk	Storage-Centric System Design for Fast, Efficient, and Low-Cost Genomics and Metagenomics Analyses	Nika Mansouri-Ghiasi#205/1623	https://events.safari.ethz.ch/hpca26-arch4health/
+2026	talk	When Biology Outpaces Compute: Compiler and Architecture Co-Design for Computational Biology	Syrine Ben Driss#	https://events.safari.ethz.ch/hpca26-arch4health/
+2026	talk	MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem	Konstantina Koliogeorgi#202/2924	https://events.safari.ethz.ch/hpca26-arch4health/
+2026	talk	Enabling Genome Analysis at Extreme Scale: Algorithms, Software, and Hardware Accelerators	Yatish Turakhia#129/7577	https://events.safari.ethz.ch/hpca26-arch4health/
+2026	talk	GenPairX: A Hardware-Algorithm Co-Designed Accelerator for Paired-End Read Mapping	Julien Eudine#334/0190	https://events.safari.ethz.ch/hpca26-arch4health/
+2026b	paper	Scalable, Portable and Live Nanopore Sequence Analysis	Hasindu Gamaarachchi#155/9888	dblp:conf/ics/Gamaarachchi26
+2026b	paper	Chronic Disease Management Networks	Krishna Kant#25/2574-1;Hirsa Kia#383/5497	dblp:conf/ics/KantK26
+2026b	paper	Addressing Key Challenges in Accelerated Computing for Omics Pipelines	Bertil Schmidt#80/1737	dblp:conf/ics/Schmidt26
+2026b	paper	POACHA: Partial Order Alignment Computation Hardware Acceleration	Zeynep Akcil#441/8414;Berkan Sahin#410/7776;Toygar Tanriverdi#441/8736;Zülal Bingöl#271/8113;Can Alkan#a/CanAlkan	dblp:conf/ics/AkcilSTBA26
+2026b	paper	In-depth data movement characterization of DNA read mapping algorithms	Berkan Sahin#410/7776;Ecem Ilgün#441/8771;Klea Zambaku#410/1102;Can Alkan#a/CanAlkan	dblp:conf/ics/SahinIZA26
+2026b	paper	Enabling Fast, Efficient, and Low-Cost Genomic and Metagenomic Analyses via Storage-Centric System Designs	Nika Mansouri-Ghiasi#205/1623;Onur Mutlu#m/OnurMutlu	dblp:conf/ics/Mansouri-Ghiasi26
+2026b	paper	Architecture for Health Initiative (Arch4Health): Computational Challenges in Health-Related Applications and the Role of Computer Architecture in Addressing Them	Nika Mansouri-Ghiasi#205/1623;Konstantina Koliogeorgi#202/2924;Onur Mutlu#m/OnurMutlu	dblp:conf/ics/Mansouri-Ghiasi26a
+2026b	talk	From Algorithm to Silicon: Hardware-Software Co-Design of a RISC-V Edit Distance Accelerator for Sequence Alignment	Max Doblas#280/2410	https://events.safari.ethz.ch/ics26-arch4health/
+2026b	talk	Accelerating Genome Analysis	Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/ics26-arch4health/
+2026b	talk	A High-Performance and Low-Cost Algorithm-Architecture Co-Design for Graph-based Genome Analysis	Eirini Tzermpou#450/1323	https://events.safari.ethz.ch/ics26-arch4health/
+2026b	talk	Sequence Alignment Acceleration on the Edge Using an FPGA MPSoC	Eric Santigosa-Lepe#	https://events.safari.ethz.ch/ics26-arch4health/
+2026b	talk	Genomics: Scale-up and Scale-out with System in a Package as-a-Platform	Raghu Shankar#160/7458	https://events.safari.ethz.ch/ics26-arch4health/
+2026b	talk	MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem	Konstantina Koliogeorgi#202/2924	https://events.safari.ethz.ch/ics26-arch4health/
