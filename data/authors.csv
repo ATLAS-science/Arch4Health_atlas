@@ -1,33 +1,33 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:nika-mansouri-ghiasi-dblpcafxbgcd,Nika Mansouri-Ghiasi,,2,0,2,0,2025,2026,2025 2026,2,1,high,one spelling of the name
-name:onur-mutlu-dblpmxonurmutlu,Onur Mutlu,,2,0,2,0,2026,2026,2026,2,1,high,one spelling of the name
-name:berkan-sahin-dblpebaxhhhg,Berkan Sahin,,2,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
-name:can-alkan-dblpaxcanalkan,Can Alkan,,2,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
-name:konstantina-koliogeorgi-dblpcacxcjce,Konstantina Koliogeorgi,,1,0,3,0,2025,2026,2025 2026,2,1,high,one spelling of the name
-name:hasindu-gamaarachchi-dblpbffxjiii,Hasindu Gamaarachchi,,1,0,1,0,2025,2026,2025 2026,0,4,high,one spelling of the name
-name:bertil-schmidt-dblpiaxbhdh,Bertil Schmidt,,1,0,0,0,2026,2026,2026,0,3,high,one spelling of the name
-name:ecem-ilgun-dblpeebxihhb,Ecem Ilgün,,1,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
-name:hirsa-kia-dblpdidxfejh,Hirsa Kia,,1,0,0,0,2026,2026,2026,1,2,high,one spelling of the name
-name:klea-zambaku-dblpebaxbbac,Klea Zambaku,,1,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
-name:krishna-kant-dblpcfxcfheyb,Krishna Kant,,1,0,0,0,2026,2026,2026,1,2,high,one spelling of the name
-name:toygar-tanriverdi-dblpeebxihdg,Toygar Tanriverdi,,1,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
-name:zeynep-akcil-dblpeebxiebe,Zeynep Akcil,,1,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
-name:zulal-bingol-dblpchbxibbd,Zülal Bingöl,,1,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
-name:can-firtina-dblpbidxihjf,Can Firtina,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:eirini-tzermpou-dblpefaxbdcd,Eirini Tzermpou,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:elton-shih,Elton Shih,,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
-name:eric-santigosa-lepe,Eric Santigosa-Lepe,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:harun-mustafa-dblpcdfxgfde,Harun Mustafa,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:hunjun-lee-dblpcfaxiiib,Hunjun Lee,,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
-name:julien-eudine-dblpddexabja,Julien Eudine,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:kisaru-liyanage-dblpcfixacge,Kisaru Liyanage,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:lizy-k-john-dblpjxlizykurianjohn,Lizy K. John,,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
-name:lukas-breitwieser-dblpbidxgcbi,Lukas Breitwieser,,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
-name:max-doblas-dblpciaxceba,Max Doblas,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:mile-sikic-dblpgaxbadfh,Mile Sikic,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:noelia-oliete-escuin-dblpdfjxcfbi,Noelia Oliete Escuin,,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
-name:raghu-shankar-dblpbgaxhefi,Raghu Shankar,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:sang-woo-jun-dblpbcexhcab,Sang Woo Jun,,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
-name:seunghee-han-dblpfcxbbfch,Seunghee Han,,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
-name:syrine-ben-driss,Syrine Ben Driss,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:yatish-turakhia-dblpbcjxhfhh,Yatish Turakhia,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:nika-mansouri-ghiasi-dblpcafxbgcd,Nika Mansouri-Ghiasi,,2,0,0,0,0,2,0,2025,2026,2025 2026,2,1,high,one spelling of the name
+name:onur-mutlu-dblpmxonurmutlu,Onur Mutlu,,2,0,0,0,0,2,0,2026,2026,2026,2,1,high,one spelling of the name
+name:berkan-sahin-dblpebaxhhhg,Berkan Sahin,,2,0,0,0,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
+name:can-alkan-dblpaxcanalkan,Can Alkan,,2,0,0,0,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
+name:konstantina-koliogeorgi-dblpcacxcjce,Konstantina Koliogeorgi,,1,0,0,0,0,3,0,2025,2026,2025 2026,2,1,high,one spelling of the name
+name:hasindu-gamaarachchi-dblpbffxjiii,Hasindu Gamaarachchi,,1,0,0,0,0,1,0,2025,2026,2025 2026,0,4,high,one spelling of the name
+name:bertil-schmidt-dblpiaxbhdh,Bertil Schmidt,,1,0,0,0,0,0,0,2026,2026,2026,0,3,high,one spelling of the name
+name:ecem-ilgun-dblpeebxihhb,Ecem Ilgün,,1,0,0,0,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:hirsa-kia-dblpdidxfejh,Hirsa Kia,,1,0,0,0,0,0,0,2026,2026,2026,1,2,high,one spelling of the name
+name:klea-zambaku-dblpebaxbbac,Klea Zambaku,,1,0,0,0,0,0,0,2026,2026,2026,3,0,high,one spelling of the name
+name:krishna-kant-dblpcfxcfheyb,Krishna Kant,,1,0,0,0,0,0,0,2026,2026,2026,1,2,high,one spelling of the name
+name:toygar-tanriverdi-dblpeebxihdg,Toygar Tanriverdi,,1,0,0,0,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:zeynep-akcil-dblpeebxiebe,Zeynep Akcil,,1,0,0,0,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:zulal-bingol-dblpchbxibbd,Zülal Bingöl,,1,0,0,0,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:can-firtina-dblpbidxihjf,Can Firtina,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:eirini-tzermpou-dblpefaxbdcd,Eirini Tzermpou,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:elton-shih,Elton Shih,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:eric-santigosa-lepe,Eric Santigosa-Lepe,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:harun-mustafa-dblpcdfxgfde,Harun Mustafa,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:hunjun-lee-dblpcfaxiiib,Hunjun Lee,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:julien-eudine-dblpddexabja,Julien Eudine,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:kisaru-liyanage-dblpcfixacge,Kisaru Liyanage,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:lizy-k-john-dblpjxlizykurianjohn,Lizy K. John,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:lukas-breitwieser-dblpbidxgcbi,Lukas Breitwieser,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:max-doblas-dblpciaxceba,Max Doblas,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:mile-sikic-dblpgaxbadfh,Mile Sikic,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:noelia-oliete-escuin-dblpdfjxcfbi,Noelia Oliete Escuin,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:raghu-shankar-dblpbgaxhefi,Raghu Shankar,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:sang-woo-jun-dblpbcexhcab,Sang Woo Jun,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:seunghee-han-dblpfcxbbfch,Seunghee Han,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:syrine-ben-driss,Syrine Ben Driss,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:yatish-turakhia-dblpbcjxhfhh,Yatish Turakhia,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
