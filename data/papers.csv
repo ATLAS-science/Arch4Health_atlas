@@ -32,3 +32,10 @@ edition,year,kind,title,people,session,track,programme
 3,2026,talk,Sequence Alignment Acceleration on the Edge Using an FPGA MPSoC,Eric Santigosa-Lepe,,,arch4health2026b.txt
 3,2026,talk,Genomics: Scale-up and Scale-out with System in a Package as-a-Platform,Raghu Shankar,,,arch4health2026b.txt
 3,2026,talk,MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem,Konstantina Koliogeorgi,,,arch4health2026b.txt
+4,2026,talk,Accelerating Genome Analysis,Onur Mutlu,,,arch4health2026c.txt
+4,2026,talk,BeSA: Benchmarks for Simulating Agent-based Models in Architecture Research,Amina Sokoli; Abdullah Giray Yağlıkçı,,,arch4health2026c.txt
+4,2026,talk,From Wi-Fi Offloading to On-Device NPU Inference: A Working Wearable for Presbyopia Correction,Arturo Vicente-Jaén; Juan L. Aragón; Pablo Artal,,,arch4health2026c.txt
+4,2026,talk,STAGE-Med: An Interactive Multi-Agent Framework for Medical Diagnosis Based on Structured Action Spaces and Global Exploration,Weiqi Li; Zihao Pu; Mengyun Zhang; Haiyu Mao,,,arch4health2026c.txt
+4,2026,talk,"Sparse by Nature, Parallel by Design: HPC for the Life Sciences",Giulia Guidi,,,arch4health2026c.txt
+4,2026,talk,Benchmarking and Accelerating Single-Cell Analysis,Wonyoung Cheon; Timur Eke; Eirini Tzermpou; Konstantina Koliogeorgi; Nika Mansouri-Ghiasi; Onur Mutlu,,,arch4health2026c.txt
+4,2026,talk,Towards Fast and Efficient Genomic Analysis with Analog In-Memory Computing Hardware,Peiyi He,,,arch4health2026c.txt

@@ -1,0 +1,11 @@
+# Arch4Health 2026 (4th Arch4Health), held with MICRO 2026
+# source: https://events.safari.ethz.ch/micro26-arch4health/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@talk Accelerating Genome Analysis | Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk BeSA: Benchmarks for Simulating Agent-based Models in Architecture Research | Amina Sokoli; Abdullah Giray Yağlıkçı {Abdullah Giray Yağlıkçı Dblpbehxeabj}
+@talk From Wi-Fi Offloading to On-Device NPU Inference: A Working Wearable for Presbyopia Correction | Arturo Vicente-Jaén; Juan L. Aragón {Juan L. Aragón Dblphfxffjb}; Pablo Artal
+@talk STAGE-Med: An Interactive Multi-Agent Framework for Medical Diagnosis Based on Structured Action Spaces and Global Exploration | Weiqi Li; Zihao Pu; Mengyun Zhang; Haiyu Mao {Haiyu Mao Dblpbhaxfeci}
+@talk Sparse by Nature, Parallel by Design: HPC for the Life Sciences | Giulia Guidi
+@talk Benchmarking and Accelerating Single-Cell Analysis | Wonyoung Cheon; Timur Eke; Eirini Tzermpou; Konstantina Koliogeorgi; Nika Mansouri-Ghiasi {Nika Mansouri-Ghiasi Dblpcafxbgcd}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+@talk Towards Fast and Efficient Genomic Analysis with Analog In-Memory Computing Hardware | Peiyi He

@@ -33,3 +33,10 @@ edition	kind	title	people	source
 2026b	talk	Sequence Alignment Acceleration on the Edge Using an FPGA MPSoC	Eric Santigosa-Lepe#	https://events.safari.ethz.ch/ics26-arch4health/
 2026b	talk	Genomics: Scale-up and Scale-out with System in a Package as-a-Platform	Raghu Shankar#160/7458	https://events.safari.ethz.ch/ics26-arch4health/
 2026b	talk	MARS: Processing-In-Memory Acceleration of Raw Signal Genome Analysis Inside the Storage Subsystem	Konstantina Koliogeorgi#202/2924	https://events.safari.ethz.ch/ics26-arch4health/
+2026c	talk	Accelerating Genome Analysis	Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/micro26-arch4health/
+2026c	talk	BeSA: Benchmarks for Simulating Agent-based Models in Architecture Research	Amina Sokoli#;Abdullah Giray Yağlıkçı#147/4019	https://events.safari.ethz.ch/micro26-arch4health/
+2026c	talk	From Wi-Fi Offloading to On-Device NPU Inference: A Working Wearable for Presbyopia Correction	Arturo Vicente-Jaén#;Juan L. Aragón#75/5591;Pablo Artal#	https://events.safari.ethz.ch/micro26-arch4health/
+2026c	talk	STAGE-Med: An Interactive Multi-Agent Framework for Medical Diagnosis Based on Structured Action Spaces and Global Exploration	Weiqi Li#;Zihao Pu#;Mengyun Zhang#;Haiyu Mao#170/5428	https://events.safari.ethz.ch/micro26-arch4health/
+2026c	talk	Sparse by Nature, Parallel by Design: HPC for the Life Sciences	Giulia Guidi#	https://events.safari.ethz.ch/micro26-arch4health/
+2026c	talk	Benchmarking and Accelerating Single-Cell Analysis	Wonyoung Cheon#;Timur Eke#;Eirini Tzermpou#;Konstantina Koliogeorgi#;Nika Mansouri-Ghiasi#205/1623;Onur Mutlu#m/OnurMutlu	https://events.safari.ethz.ch/micro26-arch4health/
+2026c	talk	Towards Fast and Efficient Genomic Analysis with Analog In-Memory Computing Hardware	Peiyi He#	https://events.safari.ethz.ch/micro26-arch4health/

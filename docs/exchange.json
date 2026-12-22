@@ -36,15 +36,24 @@
    "web": "https://events.safari.ethz.ch/ics26-arch4health/",
    "programme": true,
    "host": "ics"
+  },
+  {
+   "n": 4,
+   "year": 2026,
+   "dates": "November 1, 2026",
+   "place": "Athens, Greece",
+   "web": "https://events.safari.ethz.ch/micro26-arch4health/",
+   "programme": true,
+   "host": "micro"
   }
  ],
  "people": [
   {
-   "id": "name:nika-mansouri-ghiasi-dblpcafxbgcd",
-   "name": "Nika Mansouri-Ghiasi",
+   "id": "name:onur-mutlu-dblpmxonurmutlu",
+   "name": "Onur Mutlu",
    "aliases": [],
    "dblp": [
-    "205/1623"
+    "m/OnurMutlu"
    ],
    "orcid": "",
    "affiliations": [],
@@ -52,11 +61,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:onur-mutlu-dblpmxonurmutlu",
-   "name": "Onur Mutlu",
+   "id": "name:nika-mansouri-ghiasi-dblpcafxbgcd",
+   "name": "Nika Mansouri-Ghiasi",
    "aliases": [],
    "dblp": [
-    "m/OnurMutlu"
+    "205/1623"
    ],
    "orcid": "",
    "affiliations": [],
@@ -208,6 +217,38 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:abdullah-giray-yagl-kc-dblpbehxeabj",
+   "name": "Abdullah Giray Yağlıkçı",
+   "aliases": [],
+   "dblp": [
+    "147/4019"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:amina-sokoli",
+   "name": "Amina Sokoli",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:arturo-vicente-jaen",
+   "name": "Arturo Vicente-Jaén",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:can-firtina-dblpbidxihjf",
    "name": "Can Firtina",
    "aliases": [],
@@ -232,6 +273,16 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:eirini-tzermpou",
+   "name": "Eirini Tzermpou",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:elton-shih",
    "name": "Elton Shih",
    "aliases": [],
@@ -246,6 +297,28 @@
    "name": "Eric Santigosa-Lepe",
    "aliases": [],
    "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:giulia-guidi",
+   "name": "Giulia Guidi",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:haiyu-mao-dblpbhaxfeci",
+   "name": "Haiyu Mao",
+   "aliases": [],
+   "dblp": [
+    "170/5428"
+   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -276,6 +349,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:juan-l-aragon-dblphfxffjb",
+   "name": "Juan L. Aragón",
+   "aliases": [],
+   "dblp": [
+    "75/5591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:julien-eudine-dblpddexabja",
    "name": "Julien Eudine",
    "aliases": [],
@@ -294,6 +379,16 @@
    "dblp": [
     "258/0264"
    ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:konstantina-koliogeorgi",
+   "name": "Konstantina Koliogeorgi",
+   "aliases": [],
+   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -336,6 +431,16 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:mengyun-zhang",
+   "name": "Mengyun Zhang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:mile-sikic-dblpgaxbadfh",
    "name": "Mile Sikic",
    "aliases": [],
@@ -354,6 +459,26 @@
    "dblp": [
     "359/2518"
    ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pablo-artal",
+   "name": "Pablo Artal",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:peiyi-he",
+   "name": "Peiyi He",
+   "aliases": [],
+   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -406,12 +531,52 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:timur-eke",
+   "name": "Timur Eke",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:weiqi-li",
+   "name": "Weiqi Li",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wonyoung-cheon",
+   "name": "Wonyoung Cheon",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:yatish-turakhia-dblpbcjxhfhh",
    "name": "Yatish Turakhia",
    "aliases": [],
    "dblp": [
     "129/7577"
    ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zihao-pu",
+   "name": "Zihao Pu",
+   "aliases": [],
+   "dblp": [],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -922,6 +1087,148 @@
     {
      "id": "name:konstantina-koliogeorgi-dblpcacxcjce",
      "as_printed": "Konstantina Koliogeorgi"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026c:000",
+   "edition": 4,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Accelerating Genome Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:onur-mutlu-dblpmxonurmutlu",
+     "as_printed": "Onur Mutlu"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026c:001",
+   "edition": 4,
+   "year": 2026,
+   "kind": "talk",
+   "title": "BeSA: Benchmarks for Simulating Agent-based Models in Architecture Research",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amina-sokoli",
+     "as_printed": "Amina Sokoli"
+    },
+    {
+     "id": "name:abdullah-giray-yagl-kc-dblpbehxeabj",
+     "as_printed": "Abdullah Giray Yağlıkçı"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026c:002",
+   "edition": 4,
+   "year": 2026,
+   "kind": "talk",
+   "title": "From Wi-Fi Offloading to On-Device NPU Inference: A Working Wearable for Presbyopia Correction",
+   "session": "",
+   "people": [
+    {
+     "id": "name:arturo-vicente-jaen",
+     "as_printed": "Arturo Vicente-Jaén"
+    },
+    {
+     "id": "name:juan-l-aragon-dblphfxffjb",
+     "as_printed": "Juan L. Aragón"
+    },
+    {
+     "id": "name:pablo-artal",
+     "as_printed": "Pablo Artal"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026c:003",
+   "edition": 4,
+   "year": 2026,
+   "kind": "talk",
+   "title": "STAGE-Med: An Interactive Multi-Agent Framework for Medical Diagnosis Based on Structured Action Spaces and Global Exploration",
+   "session": "",
+   "people": [
+    {
+     "id": "name:weiqi-li",
+     "as_printed": "Weiqi Li"
+    },
+    {
+     "id": "name:zihao-pu",
+     "as_printed": "Zihao Pu"
+    },
+    {
+     "id": "name:mengyun-zhang",
+     "as_printed": "Mengyun Zhang"
+    },
+    {
+     "id": "name:haiyu-mao-dblpbhaxfeci",
+     "as_printed": "Haiyu Mao"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026c:004",
+   "edition": 4,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Sparse by Nature, Parallel by Design: HPC for the Life Sciences",
+   "session": "",
+   "people": [
+    {
+     "id": "name:giulia-guidi",
+     "as_printed": "Giulia Guidi"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026c:005",
+   "edition": 4,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Benchmarking and Accelerating Single-Cell Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wonyoung-cheon",
+     "as_printed": "Wonyoung Cheon"
+    },
+    {
+     "id": "name:timur-eke",
+     "as_printed": "Timur Eke"
+    },
+    {
+     "id": "name:eirini-tzermpou",
+     "as_printed": "Eirini Tzermpou"
+    },
+    {
+     "id": "name:konstantina-koliogeorgi",
+     "as_printed": "Konstantina Koliogeorgi"
+    },
+    {
+     "id": "name:nika-mansouri-ghiasi-dblpcafxbgcd",
+     "as_printed": "Nika Mansouri-Ghiasi"
+    },
+    {
+     "id": "name:onur-mutlu-dblpmxonurmutlu",
+     "as_printed": "Onur Mutlu"
+    }
+   ]
+  },
+  {
+   "id": "arch4health2026c:006",
+   "edition": 4,
+   "year": 2026,
+   "kind": "talk",
+   "title": "Towards Fast and Efficient Genomic Analysis with Analog In-Memory Computing Hardware",
+   "session": "",
+   "people": [
+    {
+     "id": "name:peiyi-he",
+     "as_printed": "Peiyi He"
     }
    ]
   }

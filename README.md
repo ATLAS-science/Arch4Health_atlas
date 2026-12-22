@@ -15,11 +15,11 @@ Type a name or a word of a title in the search box.
 ## A workshop with several hosts
 
 Arch4Health has its own organizers and programme committee, but it met together with bigger conferences
-(its *hosts*). It began in October 2025 with MICRO in Seoul and met in 2026 with HPCA in Sydney and with ICS in Belfast.
+(its *hosts*). It began in October 2025 with MICRO in Seoul and met in 2026 with HPCA in Sydney, with ICS in Belfast and with MICRO again in Athens.
 
 | Host | Conference | Years |
 |---|---|---|
-| MICRO | IEEE/ACM International Symposium on Microarchitecture | 2025 |
+| MICRO | IEEE/ACM International Symposium on Microarchitecture | 2025, 2026 |
 | ICS | ACM International Conference on Supercomputing | 2026 |
 | HPCA | IEEE International Symposium on High-Performance Computer Architecture | 2026 |
 
@@ -35,7 +35,7 @@ current build are in [`data/stats.json`](data/stats.json).
   part of a book shared with other workshops (found by the pages of the book's table of contents).
 - **Talks** (keynotes, tutorials, panels) and some papers come from the programme pages of
   the workshop and of its host. They are shown with a label and counted apart from the papers.
-- **Not complete yet**: the co-authors of the talks (the programmes name only the speaker).
+- **Not complete yet**: the co-authors of the talks (most programmes name only the speaker).
 
 ## Files
 
