@@ -3,8 +3,8 @@ id: arch4health
 short: "Arch4Health"
 name: "Workshop on Architecture for Health"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/Arch4Health_atlas
-site: https://zebozebo702.github.io/Arch4Health_atlas/
+repo: https://github.com/ATLAS-science/Arch4Health_atlas
+site: https://atlas-science.github.io/Arch4Health_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at Arch4Health, the Workshop on Architecture for Health:
   a workshop on computers built for medicine and biology, for example for reading DNA quickly and cheaply. It began in October 2025 with MICRO in Seoul and met in 2026 with HPCA in Sydney and with ICS in Belfast.

@@ -1,6 +1,6 @@
 # Arch4Health Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/Arch4Health_atlas/**
+**Open the atlas: https://atlas-science.github.io/Arch4Health_atlas/**
 
 A map of the people of **Arch4Health, the Workshop on Architecture for Health**: a workshop on computers built for medicine and biology, for example for reading DNA quickly and cheaply.
 
