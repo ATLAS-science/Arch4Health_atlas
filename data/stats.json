@@ -13,14 +13,14 @@
  "sessions": 0,
  "sessions_with_chairs": 0,
  "authors": 14,
- "people_without_paper": 33,
+ "people_without_paper": 31,
  "coauthor_links": 19,
  "groups": 5,
  "largest_group": 7,
  "single_people": 2,
  "confidence": {
   "high": 14,
-  "medium": 33,
+  "medium": 31,
   "low": 0
  },
  "ambiguous_initials": 0

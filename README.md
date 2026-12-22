@@ -24,7 +24,7 @@ Arch4Health has its own organizers and programme committee, but it met together 
 | HPCA | IEEE International Symposium on High-Performance Computer Architecture | 2026 |
 
 In the [joint atlas of all conferences](https://zebozebo702.github.io/Atlas_Science/) the Arch4Health galaxy
-lies partly inside the galaxy of ICS, as much as its share of the editions held there.
+lies partly inside the galaxies of its hosts, as much as its share of the editions held with each.
 
 ## What is inside
 
