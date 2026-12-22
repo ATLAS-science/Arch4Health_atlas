@@ -15,3 +15,4 @@
 - {n: 1, year: 2025, dates: "October 18, 2025", place: "Seoul, South Korea", web: "https://nikamgh.github.io/arch4health/", program: "arch4health2025.txt", checked: true, host: micro}   # 1st Arch4Health
 - {n: 2, year: 2026, dates: "January 31, 2026", place: "Sydney, Australia", web: "https://events.safari.ethz.ch/hpca26-arch4health/", program: "arch4health2026.txt", checked: true, host: hpca}   # 2nd Arch4Health
 - {n: 3, year: 2026, dates: "July 6, 2026", place: "Belfast, UK", web: "https://events.safari.ethz.ch/ics26-arch4health/", program: "arch4health2026b.txt", checked: true, host: ics}   # 3rd Arch4Health
+- {n: 4, year: 2026, dates: "November 1, 2026", place: "Athens, Greece", web: "https://events.safari.ethz.ch/micro26-arch4health/", program: "arch4health2026c.txt", checked: true, host: micro}   # 4th Arch4Health
